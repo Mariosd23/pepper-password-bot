@@ -1,0 +1,9 @@
+{
+  "name": "pepper-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local dashboard for the Pepper 96.6 competition password bot",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}

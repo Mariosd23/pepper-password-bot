@@ -1,0 +1,18 @@
+# Runtime evidence and personal data
+**/*.jsonl
+**/bot.log
+**/cron.log
+**/probe_response.html
+**/recordings/
+**/__pycache__/
+*.pyc
+# Local configuration and credentials
+.env
+.env.*
+**/*secret*
+**/*credential*
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

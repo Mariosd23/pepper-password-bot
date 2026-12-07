@@ -1,0 +1,12 @@
+# Pepper 96.6 Password Bot — cron schedule
+# Announcements: Mon-Sun at 06:00, 08:00, 10:00, 12:00, 14:00, 16:00, 18:00
+# Bot starts 5 min before each slot and records 10 minutes (HH:55 -> HH+1:05).
+#
+# IMPORTANT: make sure the machine timezone is Europe/Athens, e.g.:
+#   sudo timedatectl set-timezone Europe/Athens
+#
+# Adjust BOT_DIR to wherever you placed the pepper-bot folder.
+
+BOT_DIR=/mnt/agents/output/pepper-bot
+
+55 5,7,9,11,13,15,17 * * *  /bin/bash /mnt/agents/output/pepper-bot/pepper_bot.sh >> /mnt/agents/output/pepper-bot/cron.log 2>&1
